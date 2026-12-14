@@ -1,0 +1,222 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f0ff;
+  margin: 0;
+}
+
+.cabecalho {
+  background-color: #111122;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.conteudo {
+  margin: 30px;
+}
+
+.explicacao {
+  text-align: justify;
+  background-color: #e9ddff;
+  padding: 20px;
+  border-left: 8px solid #7b2ff7;
+  margin-bottom: 30px;
+}
+
+.conceitos {
+  background-color: #ffffff;
+  border: 3px solid #d9c7ff;
+  padding: 24px;
+  margin-bottom: 30px;
+}
+
+.conceitos h2 {
+  color: #5b1ccf;
+  margin-top: 0;
+}
+
+.conceitos p {
+  text-align: justify;
+  color: #333333;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.conceitos strong {
+  color: #5b1ccf;
+}
+
+.caixas-conceito {
+  margin-top: 18px;
+}
+
+.caixa-conceito {
+  text-align: justify;
+  display: inline-block;
+  width: 45%;
+  min-height: 150px;
+  background-color: #f7fbff;
+  border-left: 8px solid #37d5a6;
+  padding: 18px;
+  margin: 10px;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+
+.caixa-conceito h3 {
+  color: #111122;
+  margin-top: 0;
+}
+
+.catalogo {
+  background-color: white;
+  padding: 20px;
+}
+
+.card {
+  display: inline-block;
+  width: 280px;
+  height: 330px;
+  background-color: #ffffff;
+  border: 3px solid #7b2ff7;
+  margin: 15px;
+  padding: 20px;
+  vertical-align: top;
+}
+
+.card h2 {
+  color: #5b1ccf;
+  text-align: center;
+}
+.card p {
+  font-size: 16px;
+  color: #333333;
+}
+.tag {
+  display: inline-block;
+  background-color: #37d5a6;
+  color: #111122;
+  padding: 8px;
+  font-weight: bold;
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 10px;
+}
+
+.card h2 {
+  margin: 0 0 12px;
+}
+
+.card p {
+  line-height: 1.35;
+  margin: 12px 0;
+}
+
+.card .imagem-componente {
+  width: 100%;
+  max-width: 235px;
+  height: 120px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+.comparacao-display {
+  background-color: white;
+  border-top: 6px solid #7b2ff7;
+  padding: 24px;
+  margin-top: 30px;
+}
+.comparacao-display h2 {
+  color: #5b1ccf;
+  margin-top: 0;
+}
+.intro-display {
+  text-align: justify;
+  max-width: 900px;
+  color: #333333;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.intro-display strong {
+  color: #5b1ccf;
+}
+.grupo-display {
+  margin-top: 20px;
+}
+.tipo-display {
+  display: inline-block;
+  width: 30%;
+  min-width: 250px;
+  min-height: 360px;
+  background-color: #fafaff;
+  border: 2px solid #d9c7ff;
+  padding: 18px;
+  margin: 10px;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+.tipo-display h3 {
+  color: #111122;
+  margin-top: 0;
+}
+.tipo-display code {
+  background-color: #e9ddff;
+  color: #5b1ccf;
+  padding: 4px 6px;
+}
+.tipo-display p {
+  color: #333333;
+  line-height: 1.4;
+}
+.area-demonstracao {
+  background-color: #ffffff;
+  border: 2px dashed #7b2ff7;
+  padding: 14px;
+  min-height: 120px;
+  margin: 16px 0;
+}
+.exemplo-block {
+  display: block;
+  background-color: #d9c7ff;
+  color: #111122;
+  padding: 10px;
+  text-align: center;
+}
+.exemplo-inline {
+  display: inline;
+  background-color: #37d5a6;
+  color: #111122;
+  padding: 8px;
+  line-height: 2.6;
+  font-weight: bold;
+}
+.caixa-inline-block {
+  display: inline block;
+  width: 82px;
+  height: 58px;
+  background-color: #111122;
+  color: white;
+  padding: 10px;
+  margin: 6px;
+  text-align: center;
+  box-sizing: border-box;
+  vertical-align: top;
+}
+.observacao-display {
+  background-color: #f3f0ff;
+  border-left: 6px solid #37d5a6;
+  padding: 10px;
+  font-size: 15px;
+}
+.rodape {
+  background-color: #111122;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 8px;
+}

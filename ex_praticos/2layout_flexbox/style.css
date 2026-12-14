@@ -1,0 +1,240 @@
+html {
+  scroll-bahvior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f8;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.cabecalho {
+  background-color: #111122;
+  color: white;
+  text-align: center;
+  padding: 35px;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: #7b2ff7;
+  padding: 15px;
+}
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+}
+.menu a:hover,
+.menu a:focus {
+  background-color: #5b1ccf;
+  outline: none;
+}
+.cabecalho,
+.explicacao-flex,
+.disciplinas,
+.laboratorio-flex,
+.rodape {
+  scroll-margin-top: 20px;
+}
+.conteudo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 30px;
+  box-sizing: bor-derbox;
+}
+.apresentacao {
+  background-color: #e9ddff;
+  padding: 24px;
+  border-left: 8px solid #7b2ff7;
+}
+.apresentacao h2,
+.explicacao-flex h2,
+.disciplinas h2,
+.laboratorio-flex h2 {
+  color: #5b1ccf;
+  margin-top: 0;
+}
+.apresentacao p,
+.explicacao-flex p,
+.disciplinas p,
+.laboratorio-flex p {
+  color: #333333;
+  font-size: 17px;
+  line-height: 1.5;
+  text-align: justify;
+}
+.explicacao-flex,
+.disciplinas,
+.laboratorio-flex {
+  background-color: white;
+  border: 2px solid #d9c7ff;
+  padding: 25px;
+}
+.explicacao-flex strong,
+.disciplinas strong {
+  color: #5b1ccf;
+}
+.caixas-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.caixa-flex {
+  flex: 1 1 240px;
+  background-color: #f7fbff;
+  border-left: 8px solid #37d5a6;
+  padding: 18px;
+}
+.caixa-flex h3 {
+  color: #111122;
+  margin-top: 0;
+}
+.caixa-flex code,
+.demo-flex code {
+  display: inline-block;
+  max-width: 100%;
+  background-color: #e9ddff;
+  color: #5b1ccf;
+  padding: 4px 6px;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  width: 250px;
+  min-height: 190px;
+  padding: 25px;
+  border: 2px solid #7b2ff7;
+  text-align: center;
+  box-sizing: border-box;
+}
+.card h2 {
+  color: #5b1ccf;
+}
+.card p {
+  color: #333333;
+  font-size: 16px;
+}
+.botao-estudar {
+  display: inline-block;
+  margin-top: auto;
+  background-color: #37d5a6;
+  color: #111122;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    transform 0.2s;
+}
+.botao-estudar:hover,
+.botao-estudar:focus {
+  background-color: #28b88c;
+  transform: translateY(-2px);
+  outline: none;
+}
+.demos-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.demo-flex {
+  flex: 1 1 200px;
+  background-color: #fafaff;
+  border: 2px solid #d9c7ff;
+  padding: 18px;
+  box-sizing: border-box;
+}
+.demo-flex h3 {
+  color: #111122;
+  margin-top: 0;
+}
+.palco-flex {
+  display: flex;
+  gap: 10px;
+  min-height: 110px;
+  background-color: #ffffff;
+  border: 2px dashed #7b2ff7;
+  padding: 14px;
+  margin: 16px 0;
+  box-sizing: border-box;
+}
+.palco-flex span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: #37d5a6;
+  color: #111122;
+  font-weight: bold;
+}
+.exemplo-center {
+  justify-content: center;
+  align-items: center;
+}
+.exemplo-between {
+  justify-content: space-between;
+  align-items: center;
+}
+.exemplo-align {
+  align-items: center;
+}
+.exemplo-align .baixo {
+  height: 38px;
+}
+.exemplo-align .medio {
+  height: 64px;
+}
+.exemplo-align .alto {
+  height: 90px;
+}
+.exemplo-wrap {
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+footer {
+  font-size: 14px;
+  background-color: #111122;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.rodape p {
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .cabecalho {
+    padding: 25;
+  }
+  .conteudo {
+    padding: 18px;
+  }
+  .card {
+    width: 100%;
+  }
+}
